@@ -71,6 +71,6 @@ Currently working at **CodroidHub Pvt. Ltd.**, contributing to projects across e
 
 ### Connect With Me
 
-- **LinkedIn:** [Annant Dahiya](https://www.linkedin.com/in/annant-dahiya-4ba65022b/)
+- **LinkedIn:** [Annant](https://www.linkedin.com/in/annant-4ba65022b/)
 - **Email:** [annantd83@gmail.com](mailto:annantd83@gmail.com)
 - **Portfolio:** Add your portfolio URL here.
