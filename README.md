@@ -1,4 +1,4 @@
-# Hi, I'm Annant Dahiya
+# Hi, I'm Annant
 
 ### Associate Full Stack Developer | Software Developer
 
