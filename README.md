@@ -43,22 +43,6 @@ Currently working at **CodroidHub Pvt. Ltd.**, contributing to projects across e
 
 ---
 
-### Selected Projects
-
-**OnlineSaif – Panjab University**
-- Instrument booking and sample submission platform.
-- Integrated BillDesk payments, automated bill generation, and digital signatures.
-
-**LineMetric**
-- Computer vision-based industrial measurement application.
-- Implemented width measurement and color intensity analysis using Python and OpenCV.
-
-**Smart Campus**
-- School management platform for academic and administrative operations.
-- Worked on Report Cards, Timetables, and Finance modules.
-
----
-
 ### What I Work On
 
 - Full-stack web application development.
